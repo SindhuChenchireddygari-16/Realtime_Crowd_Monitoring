@@ -140,17 +140,3 @@ for i in 0 1 2 3 4 5 6 7; do
 done
 ```
 
-## Reference
-*[https://github.com/ultralytics/yolov5](https://github.com/ultralytics/yolov5)*    
-    
-*[https://github.com/deepcam-cn/yolov5-face](https://github.com/Krasjet-Yu/YOLO-FaceV2)*  
-    
-*[https://github.com/open-mmlab/mmdetection](https://github.com/open-mmlab/mmdetection)*   
-    
-*[https://github.com/dongdonghy/repulsion_loss_pytorch](https://github.com/dongdonghy/repulsion_loss_pytorch)*   
-
-
-
-## Contact
-
-We use code's license is MIT License. The code can be used for business inquiries or professional support requests.
